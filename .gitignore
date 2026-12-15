@@ -1,0 +1,7 @@
+.godot/
+build/
+*.tmp
+*.log
+*.apk
+*.ids
+export_credentials.cfg
